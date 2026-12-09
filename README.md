@@ -993,7 +993,7 @@ Developed by **Khaled Salman**
 ### التواصل
 
 - **المطور:** Khaled Salman
-- **البريد الإلكتروني:**  khalidsalman71402gmail.com
+- **البريد الإلكتروني:** Khalidsalman7140@gmail.com
 - **رقم التواصل:** +967 783701365
 - **الدولة:** الجمهورية اليمنية
 - **GitHub:** https://github.com/khalidsalman7140-oss
